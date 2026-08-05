@@ -61,8 +61,9 @@ Após a execução, são registrados os dados processados, como turma atribuída
 
 A demonstração utiliza dados fictícios para preservar a privacidade dos estudantes.
 
-*(Adicionar imagem ou vídeo da automação aqui)*
+🎥 Vídeo demonstrativo da automação:
 
+[Assistir demonstração no YouTube](https://youtu.be/oWn0NUmfxZI)
 ---
 
 ## Objetivo
