@@ -16,7 +16,7 @@ A solução automatiza etapas do processo, reduzindo erros de preenchimento e fa
 
 ✅ Atribuição automática dos alunos entre turmas disponíveis.
 
-✅ Processamento dos pedidos de amizade e registro de vínculos de referência.
+✅ Processamento dos pedidos de amizade e registro de vínculos de referência. 
 
 ✅ Validação automática para evitar duplicidade de registros.
 
