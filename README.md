@@ -35,11 +35,25 @@ A solução automatiza etapas do processo, reduzindo erros de preenchimento e fa
 
 ## Estrutura do projeto
 
-📄 **Escolhas_5ano**
-- Entrada dos dados dos alunos e preferências.
+📄 **Escolhas_5ano**  
+Planilha utilizada como entrada dos dados.  
+Nela são informados os alunos e suas preferências de amizade, que serão utilizadas pela automação.
 
-📄 **Turmas_6ano**
-- Resultado gerado pela automação.
+📄 **Turmas_6ano**  
+Planilha responsável por receber os resultados gerados pela macro VBA.  
+Após a execução, são registrados os dados processados, como turma atribuída, vínculo de referência e histórico.
+
+---
+
+## Fluxo da automação
+
+1. O usuário informa os dados do aluno na planilha **Escolhas_5ano**.
+2. Ao clicar no botão de execução, a macro VBA é acionada.
+3. O sistema realiza validações para evitar registros duplicados.
+4. As informações de amizade são processadas e um vínculo de referência é registrado.
+5. Uma turma disponível é atribuída automaticamente.
+6. Os dados são enviados para a planilha **Turmas_6ano**.
+7. O registro original é armazenado no histórico para consultas futuras.
 
 ---
 
